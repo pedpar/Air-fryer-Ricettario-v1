@@ -1,0 +1,808 @@
+[
+  {
+    "id": 1,
+    "name": "Pollo croccante alle erbe",
+    "origin": "Italiana",
+    "category": "Pollo",
+    "time": "30 min",
+    "temperature": "180°C",
+    "ingredients": [
+      "450 g petto di pollo",
+      "1 uovo",
+      "50 g pangrattato",
+      "paprika, rosmarino, sale"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 390,
+      "protein": 42,
+      "carbs": 24,
+      "fat": 12
+    },
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 2,
+    "name": "Patate rustiche",
+    "origin": "Italiana",
+    "category": "Contorno",
+    "time": "25 min",
+    "temperature": "190°C",
+    "ingredients": [
+      "500 g patate",
+      "1 cucchiaio olio EVO",
+      "rosmarino",
+      "paprika"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 220,
+      "protein": 5,
+      "carbs": 36,
+      "fat": 7
+    },
+    "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 3,
+    "name": "Salmone al limone",
+    "origin": "Italiana",
+    "category": "Pesce",
+    "time": "12 min",
+    "temperature": "180°C",
+    "ingredients": [
+      "450 g salmone",
+      "1 limone",
+      "prezzemolo",
+      "sale e pepe"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": 34,
+      "carbs": 3,
+      "fat": 20
+    },
+    "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 4,
+    "name": "Zucchine gratinate",
+    "origin": "Italiana",
+    "category": "Verdure",
+    "time": "12 min",
+    "temperature": "185°C",
+    "ingredients": [
+      "400 g zucchine",
+      "35 g pangrattato",
+      "20 g parmigiano",
+      "olio EVO"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 145,
+      "protein": 7,
+      "carbs": 14,
+      "fat": 7
+    },
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 5,
+    "name": "Polpette al sugo rapido",
+    "origin": "Italiana",
+    "category": "Carne",
+    "time": "14 min",
+    "temperature": "180°C",
+    "ingredients": [
+      "400 g macinato magro",
+      "1 uovo",
+      "30 g pangrattato",
+      "passata di pomodoro"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 320,
+      "protein": 31,
+      "carbs": 13,
+      "fat": 15
+    },
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 6,
+    "name": "Frittata di verdure",
+    "origin": "Italiana",
+    "category": "Uova",
+    "time": "12 min",
+    "temperature": "170°C",
+    "ingredients": [
+      "5 uova",
+      "150 g spinaci",
+      "30 g parmigiano",
+      "sale"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 235,
+      "protein": 19,
+      "carbs": 4,
+      "fat": 16
+    },
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 7,
+    "name": "Gamberi paprika e aglio",
+    "origin": "Italiana",
+    "category": "Pesce",
+    "time": "8 min",
+    "temperature": "190°C",
+    "ingredients": [
+      "400 g gamberi",
+      "1 cucchiaino olio",
+      "aglio",
+      "paprika"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 190,
+      "protein": 32,
+      "carbs": 3,
+      "fat": 6
+    },
+    "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 8,
+    "name": "Melanzane croccanti",
+    "origin": "Italiana",
+    "category": "Verdure",
+    "time": "14 min",
+    "temperature": "190°C",
+    "ingredients": [
+      "1 melanzana",
+      "40 g pangrattato",
+      "1 uovo",
+      "origano"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 180,
+      "protein": 8,
+      "carbs": 25,
+      "fat": 6
+    },
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 9,
+    "name": "Muffin di avena e banana",
+    "origin": "Internazionale",
+    "category": "Dolce",
+    "time": "12 min",
+    "temperature": "160°C",
+    "ingredients": [
+      "2 banane",
+      "100 g avena",
+      "1 uovo",
+      "cannella"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 175,
+      "protein": 5,
+      "carbs": 29,
+      "fat": 5
+    },
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 10,
+    "name": "Tofu speziato",
+    "origin": "Internazionale",
+    "category": "Vegetariano",
+    "time": "15 min",
+    "temperature": "190°C",
+    "ingredients": [
+      "400 g tofu",
+      "1 cucchiaio salsa di soia",
+      "paprika",
+      "1 cucchiaino olio"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 245,
+      "protein": 23,
+      "carbs": 8,
+      "fat": 14
+    },
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 11,
+    "name": "Cosce di pollo al limone",
+    "origin": "Italiana",
+    "category": "Carne",
+    "time": "25 min",
+    "temperature": "185°C",
+    "ingredients": [
+      "600 g cosce disossate",
+      "limone",
+      "timo",
+      "olio EVO"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 360,
+      "protein": 37,
+      "carbs": 2,
+      "fat": 22
+    },
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 12,
+    "name": "Cavolfiore speziato",
+    "origin": "Internazionale",
+    "category": "Verdure",
+    "time": "15 min",
+    "temperature": "190°C",
+    "ingredients": [
+      "500 g cavolfiore",
+      "yogurt",
+      "curry",
+      "olio EVO"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 130,
+      "protein": 7,
+      "carbs": 16,
+      "fat": 5
+    },
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 13,
+    "name": "Toast integrali caprese",
+    "origin": "Italiana",
+    "category": "Snack",
+    "time": "6 min",
+    "temperature": "180°C",
+    "ingredients": [
+      "4 fette pane integrale",
+      "125 g mozzarella",
+      "pomodoro",
+      "basilico"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 285,
+      "protein": 16,
+      "carbs": 31,
+      "fat": 10
+    },
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 14,
+    "name": "Merluzzo panato",
+    "origin": "Italiana",
+    "category": "Pesce",
+    "time": "13 min",
+    "temperature": "185°C",
+    "ingredients": [
+      "450 g merluzzo",
+      "40 g pangrattato",
+      "limone",
+      "prezzemolo"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 250,
+      "protein": 34,
+      "carbs": 18,
+      "fat": 5
+    },
+    "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 15,
+    "name": "Carote glassate",
+    "origin": "Internazionale",
+    "category": "Contorno",
+    "time": "14 min",
+    "temperature": "185°C",
+    "ingredients": [
+      "450 g carote",
+      "1 cucchiaino miele",
+      "olio EVO",
+      "timo"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 125,
+      "protein": 2,
+      "carbs": 21,
+      "fat": 4
+    },
+    "image": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 16,
+    "name": "Falafel al forno ad aria",
+    "origin": "Mediorientale",
+    "category": "Vegetariano",
+    "time": "14 min",
+    "temperature": "185°C",
+    "ingredients": [
+      "240 g ceci cotti",
+      "prezzemolo",
+      "cumino",
+      "30 g farina"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 260,
+      "protein": 12,
+      "carbs": 35,
+      "fat": 8
+    },
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 17,
+    "name": "Empanadas colombianas",
+    "origin": "Colombiana",
+    "category": "Tradizionale",
+    "time": "14 min",
+    "temperature": "180°C",
+    "ingredients": [
+      "250 g masarepa",
+      "300 ml acqua tiepida",
+      "200 g carne macinata",
+      "1 patata",
+      "hogao"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 310,
+      "protein": 15,
+      "carbs": 43,
+      "fat": 9
+    },
+    "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 18,
+    "name": "Arepas de choclo",
+    "origin": "Colombiana",
+    "category": "Tradizionale",
+    "time": "10 min",
+    "temperature": "180°C",
+    "ingredients": [
+      "250 g mais dolce",
+      "100 g farina di mais precotta",
+      "60 ml latte",
+      "60 g queso"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 285,
+      "protein": 9,
+      "carbs": 43,
+      "fat": 9
+    },
+    "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 19,
+    "name": "Papa rellena",
+    "origin": "Colombiana",
+    "category": "Tradizionale",
+    "time": "16 min",
+    "temperature": "185°C",
+    "ingredients": [
+      "500 g patate",
+      "180 g carne macinata",
+      "1 uovo",
+      "cipolla e pomodoro"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 330,
+      "protein": 17,
+      "carbs": 43,
+      "fat": 10
+    },
+    "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 20,
+    "name": "Patacones",
+    "origin": "Colombiana",
+    "category": "Tradizionale",
+    "time": "12 min",
+    "temperature": "190°C",
+    "ingredients": [
+      "2 platani verdi",
+      "1 cucchiaino olio",
+      "sale"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 210,
+      "protein": 2,
+      "carbs": 47,
+      "fat": 2
+    },
+    "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 21,
+    "name": "Buñuelos colombianos",
+    "origin": "Colombiana",
+    "category": "Tradizionale",
+    "time": "10 min",
+    "temperature": "175°C",
+    "ingredients": [
+      "150 g amido di tapioca",
+      "100 g queso fresco",
+      "1 uovo",
+      "1 cucchiaio latte"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 245,
+      "protein": 7,
+      "carbs": 31,
+      "fat": 10
+    },
+    "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 22,
+    "name": "Chicharrón croccante",
+    "origin": "Colombiana",
+    "category": "Tradizionale",
+    "time": "22 min",
+    "temperature": "190°C",
+    "ingredients": [
+      "450 g pancetta di maiale",
+      "sale",
+      "cumino"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 410,
+      "protein": 22,
+      "carbs": 1,
+      "fat": 35
+    },
+    "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 23,
+    "name": "Pollo apanado colombiano",
+    "origin": "Colombiana",
+    "category": "Tradizionale",
+    "time": "16 min",
+    "temperature": "185°C",
+    "ingredients": [
+      "450 g pollo",
+      "1 uovo",
+      "60 g pangrattato",
+      "comino e paprika"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 350,
+      "protein": 39,
+      "carbs": 19,
+      "fat": 12
+    },
+    "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 24,
+    "name": "Almojábanas",
+    "origin": "Colombiana",
+    "category": "Tradizionale",
+    "time": "12 min",
+    "temperature": "175°C",
+    "ingredients": [
+      "150 g amido di mais",
+      "150 g queso fresco",
+      "1 uovo",
+      "2 cucchiai latte"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 220,
+      "protein": 8,
+      "carbs": 26,
+      "fat": 9
+    },
+    "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 25,
+    "name": "Yuca croccante",
+    "origin": "Colombiana",
+    "category": "Tradizionale",
+    "time": "16 min",
+    "temperature": "190°C",
+    "ingredients": [
+      "500 g yuca cotta",
+      "1 cucchiaino olio",
+      "sale",
+      "lime"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 230,
+      "protein": 2,
+      "carbs": 54,
+      "fat": 2
+    },
+    "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 26,
+    "name": "Chorizo colombiano",
+    "origin": "Colombiana",
+    "category": "Tradizionale",
+    "time": "12 min",
+    "temperature": "180°C",
+    "ingredients": [
+      "400 g chorizo colombiano"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 390,
+      "protein": 19,
+      "carbs": 3,
+      "fat": 33
+    },
+    "image": "https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 27,
+    "name": "Ceci croccanti",
+    "origin": "Internazionale",
+    "category": "Snack",
+    "time": "14 min",
+    "temperature": "190°C",
+    "ingredients": [
+      "400 g ceci cotti",
+      "paprika",
+      "olio EVO",
+      "sale"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 190,
+      "protein": 9,
+      "carbs": 27,
+      "fat": 5
+    },
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 28,
+    "name": "Peperoni ripieni",
+    "origin": "Italiana",
+    "category": "Verdure",
+    "time": "15 min",
+    "temperature": "180°C",
+    "ingredients": [
+      "2 peperoni",
+      "150 g ricotta",
+      "80 g cous cous cotto",
+      "origano"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 210,
+      "protein": 11,
+      "carbs": 22,
+      "fat": 9
+    },
+    "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 29,
+    "name": "Mini frittelle di ricotta",
+    "origin": "Italiana",
+    "category": "Dolce",
+    "time": "10 min",
+    "temperature": "170°C",
+    "ingredients": [
+      "200 g ricotta",
+      "1 uovo",
+      "50 g farina",
+      "scorza di limone"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 190,
+      "protein": 10,
+      "carbs": 19,
+      "fat": 8
+    },
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=82"
+  },
+  {
+    "id": 30,
+    "name": "Bocconcini di tacchino",
+    "origin": "Italiana",
+    "category": "Carne",
+    "time": "12 min",
+    "temperature": "185°C",
+    "ingredients": [
+      "450 g tacchino",
+      "30 g pangrattato",
+      "senape",
+      "paprika"
+    ],
+    "steps": [
+      "Prepara e taglia gli ingredienti in pezzi uniformi.",
+      "Condisci secondo la ricetta e disponi nel cestello senza sovraccaricarlo.",
+      "Cuoci, controllando la doratura e girando a metà cottura se necessario.",
+      "Verifica la cottura completa, soprattutto per carne e pesce, prima di servire."
+    ],
+    "nutrition": {
+      "kcal": 280,
+      "protein": 38,
+      "carbs": 13,
+      "fat": 8
+    },
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=82"
+  }
+]
